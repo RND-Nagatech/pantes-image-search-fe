@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="sage-field" x1="260" y1="800" x2="1550" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7ede0" stop-opacity=".18"/>
+      <stop offset=".6" stop-color="#dfe8d9" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#d8e5d1" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="white-ribbon" x1="0" y1="640" x2="1550" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity=".8"/>
+      <stop offset=".58" stop-color="#ffffff" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#fdfefb" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="upper-ribbon" x1="1020" y1="330" x2="1560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e1eadb" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#dce7d5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#dce7d5" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/>
+      <stop offset=".76" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="soft-edge"><path fill="url(#fade)" d="M0 0h1600v900H0z"/></mask>
+  </defs>
+  <g mask="url(#soft-edge)">
+    <path d="M-120 510C120 740 265 500 430 600S720 820 890 575 1100 300 1280 190 1470 100 1710 50V940H-120Z" fill="url(#sage-field)"/>
+    <path d="M-120 470C120 700 265 460 430 560S720 780 890 535 1100 260 1280 150 1470 60 1710 10L1710 140C1450 195 1100 360 890 665C720 910 585 850 430 690C265 580 120 820-120 590Z" fill="url(#white-ribbon)"/>
+    <path d="M1710-90C1470-75 1340-10 1220 100S1110 340 1000 430C1190 245 1390 180 1710 135Z" fill="url(#upper-ribbon)"/>
+    <g stroke="#bdcfb5" stroke-width=".7" opacity=".19">
+      <path d="M-120 492 C120 722 265 482 430 582 S720 802 890 557 1100 282 1280 172 1470 82 1710 32"/>
+      <path d="M-120 495 C120 725 265 485 430 585 S720 805 890 560 1100 285 1280 175 1470 85 1710 35"/>
+      <path d="M-120 498 C120 728 265 488 430 588 S720 808 890 563 1100 288 1280 178 1470 88 1710 38"/>
+      <path d="M-120 501 C120 731 265 491 430 591 S720 811 890 566 1100 291 1280 181 1470 91 1710 41"/>
+      <path d="M-120 504 C120 734 265 494 430 594 S720 814 890 569 1100 294 1280 184 1470 94 1710 44"/>
+      <path d="M-120 507 C120 737 265 497 430 597 S720 817 890 572 1100 297 1280 187 1470 97 1710 47"/>
+      <path d="M-120 510 C120 740 265 500 430 600 S720 820 890 575 1100 300 1280 190 1470 100 1710 50"/>
+      <path d="M-120 513 C120 743 265 503 430 603 S720 823 890 578 1100 303 1280 193 1470 103 1710 53"/>
+      <path d="M-120 516 C120 746 265 506 430 606 S720 826 890 581 1100 306 1280 196 1470 106 1710 56"/>
+      <path d="M-120 519 C120 749 265 509 430 609 S720 829 890 584 1100 309 1280 199 1470 109 1710 59"/>
+      <path d="M-120 522 C120 752 265 512 430 612 S720 832 890 587 1100 312 1280 202 1470 112 1710 62"/>
+      <path d="M-120 525 C120 755 265 515 430 615 S720 835 890 590 1100 315 1280 205 1470 115 1710 65"/>
+      <path d="M-120 528 C120 758 265 518 430 618 S720 838 890 593 1100 318 1280 208 1470 118 1710 68"/>
+      <path d="M-120 531 C120 761 265 521 430 621 S720 841 890 596 1100 321 1280 211 1470 121 1710 71"/>
+      <path d="M-120 534 C120 764 265 524 430 624 S720 844 890 599 1100 324 1280 214 1470 124 1710 74"/>
+      <path d="M-120 537 C120 767 265 527 430 627 S720 847 890 602 1100 327 1280 217 1470 127 1710 77"/>
+      <path d="M-120 540 C120 770 265 530 430 630 S720 850 890 605 1100 330 1280 220 1470 130 1710 80"/>
+      <path d="M-120 543 C120 773 265 533 430 633 S720 853 890 608 1100 333 1280 223 1470 133 1710 83"/>
+      <path d="M-120 546 C120 776 265 536 430 636 S720 856 890 611 1100 336 1280 226 1470 136 1710 86"/>
+      <path d="M-120 549 C120 779 265 539 430 639 S720 859 890 614 1100 339 1280 229 1470 139 1710 89"/>
+      <path d="M-120 552 C120 782 265 542 430 642 S720 862 890 617 1100 342 1280 232 1470 142 1710 92"/>
+      <path d="M-120 555 C120 785 265 545 430 645 S720 865 890 620 1100 345 1280 235 1470 145 1710 95"/>
+    </g>
+    <path d="M-120 478C120 708 265 468 430 568S720 788 890 543 1100 268 1280 158 1470 68 1710 18" stroke="#ffffff" stroke-opacity=".65" stroke-width="1.2"/>
+  </g>
+</svg>

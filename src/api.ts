@@ -5,11 +5,14 @@ export type SearchResponse = {
   model_version: string;
   index_version: string;
   results: SimilarityItem[];
+  total_results?: number;
   page_size: number;
   offset: number;
   has_more: boolean;
   next_offset: number | null;
   similarity_threshold: number;
+  products?: ProductResult[] | null;
+  stock_summary?: StockSummary | null;
 };
 
 export type CatalogItem = {
@@ -22,6 +25,15 @@ export type ProductResult = {
   status: 'ok' | 'partial' | 'not_found';
   items: CatalogItem[];
   total_items: number;
+  total_stock?: number;
+};
+export type StockSummary = {
+  total_stock: number;
+  representative: {
+    barcode_filename: string;
+    nama_jenis: string | null;
+    score: number;
+  } | null;
 };
 export type ProductDetailsResponse = {
   query_id: string | null;

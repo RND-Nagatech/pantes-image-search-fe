@@ -3,9 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f3ea" />
+    <meta name="theme-color" content="#f7f5f1" />
     <meta name="description" content="Cari model perhiasan serupa dan lihat detail barangnya." />
     <title>Pantes Visual Search</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/playfair-display-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (() => {
+        let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        try {
+          const saved = localStorage.getItem('pantes-theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+        } catch { /* Theme falls back to the system preference. */ }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
